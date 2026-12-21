@@ -1,0 +1,21 @@
+var c=findItem('SC7 · Tranqui','Composition');c.openInViewer();clearComp(c);var E=[];
+var cm=cam(c,'CAM');
+var st=SL(c,'Estrellitas');var P=[[160,420],[920,520],[200,1180],[880,1260],[760,300],[300,640]];
+for(var i=0;i<P.length;i++){var nm='Estrella '+(i+1);G(st,nm);var sp=GC(st,nm).addProperty('ADBE Vector Shape - Star');sp.property('ADBE Vector Star Type').setValue(1);sp.property('ADBE Vector Star Points').setValue(4);sp.property('ADBE Vector Star Outer Radius').setValue(22);sp.property('ADBE Vector Star Inner Radius').setValue(6);
+ paint(st,nm,HEX.W);GT(st,nm).property('ADBE Vector Position').setValue(P[i]);
+ expr(GT(st,nm).property('ADBE Vector Scale'),'var s=60+40*Math.sin(time*4+'+i+');[s,s]',E,nm);}
+var e=earth(c,'Tierra',[540,1000],320,E);keys(e.fase,[[0,0],[3.2,420]],false);
+expr(e.ctrl.transform.position,'value+[0,14*Math.sin(time*2.2)]',E,'flota');
+var pe=persona(c,'Vos',[540,682]);expr(pe.transform.rotation,'6*Math.sin(time*3)',E,'vos balanceo');
+expr(pe.transform.position,'value+[0,14*Math.sin(time*2.2)]',E,'vos flota');
+var t=txt(c,'tranqui',FONT.U,96,HEX.N,[540,380],'center');t.name='Tranqui';t.comment='font:'+FONT.U;
+var b=SL(c,'Tranqui fondo');rect(b,'Globo',[100,100],[0,0],40,HEX.W);path(b,'Cola',[[0,0],[56,0],[8,50]],true,false,[0,0],HEX.W);b.parent=t;
+expr(b.transform.position,'parent.transform.anchorPoint',E,'tr pos');
+expr(GC(b,'Globo').property(1).property('ADBE Vector Rect Size'),'var r=parent.sourceRectAtTime(time,false);[r.width+90,r.height+60]',E,'tr tam');
+expr(GC(b,'Globo').property(1).property('ADBE Vector Rect Roundness'),'var r=parent.sourceRectAtTime(time,false);(r.height+60)/2',E,'tr red');
+expr(GT(b,'Cola').property('ADBE Vector Position'),'var r=parent.sourceRectAtTime(time,false);[-(r.width+90)/2+40,(r.height+60)/2-4]',E,'tr cola');
+expr(b.transform.opacity,'parent.transform.opacity',E,'tr op');b.moveAfter(t);
+pop(t,0.1,115);keys(t.transform.rotation,[[0.1,6],[0.5,-2]]);
+parentAll([st,e.ctrl,pe,t],cm);
+keys(cm.transform.scale,[[0,[112,112]],[3.2,[100,100]]]);
+return {errs:E,layers:c.numLayers};

@@ -1,0 +1,64 @@
+# BITÁCORA — TE TIRO UNA DUDA
+
+## 16/12/2026
+- Se creó la carpeta del proyecto con la estructura 01_Branding … 13_Estadisticas y un LEEME en cada una.
+- Se hizo la investigación inicial de competidores y de la política de YouTube, y se verificó el nombre: libre en las tres plataformas.
+- Se hicieron las tres propuestas de marca (A Lanzada, B Globo, C Encastre), cada una aplicada a:
+  - identidad: logo, isotipo, paleta, tipografía, categorías y firma sonora;
+  - redes: banner de YouTube con zona segura, foto de perfil y marca de agua;
+  - 2 miniaturas;
+  - 2 fotogramas de Short con zonas de interfaz.
+- Ajustes después de revisar: subtítulos de los Shorts dentro de la zona segura, ilustraciones más chicas, miniaturas sin superposiciones y foto de perfil C circular.
+- Se exportó todo a `01_Branding/Propuestas de marca v1/`.
+
+## 16/12/2026 (tarde)
+- Juan Manuel eligió la **propuesta B «Globo»**. La marqué como ELEGIDA en el tablero Main.
+- Juan Manuel pidió la dirección de animación: todo se mueve, cámara viva, mezcla de gráfico y material real, sonidos de bancos gratuitos y videos muy trabajados. Quedó escrita en `02_Estrategia/direccion-de-animacion-v1.md`, con una copia en `Manual de Marca`.
+- Logos de la B en SVG con el texto en curvas y PNG @2x: principal en color, transparente, positivo, mono blanco y mono negro con «duda» calada, horizontal, 3 isotipos y foto de perfil.
+- Tableros nuevos en el lienzo:
+  - **B-manual**: versiones del logo, proporción de color, jerarquía tipográfica y reglas.
+  - **B-motion**: 7 reglas, storyboard de 6 cuadros del Short de la Tierra con cámara, movimiento y sonido, y las 5 capas vivas.
+- Exporté el PDF del manual de la B: `01_Branding/Manual de Marca/ttud-manual-de-marca-B-v1.pdf`.
+- Siguiente paso: las 100 ideas.
+
+## 16/12/2026 (noche)
+- Se creó la copia en el segundo cerebro: `D:\Desktop\Claude\te tiro una duda\`, con la foto de perfil, los logos, el manual, la dirección de animación y las propuestas. También se agregó al LEEME general de `Claude`.
+- Se exportaron las 2 miniaturas de la B como archivos sueltos de 1280 × 720 (JPG y PNG) en `04_miniaturas` y en el proyecto (`10_Miniaturas`). Se corrigió «Tierra» con mayúscula.
+- Banner de YouTube de la B a tamaño real, 2560 × 1440, con zonas seguras para celu, compu y TV, en `05_banner` y en el proyecto (`01_Branding/Recursos Graficos`).
+- Canal de YouTube creado: https://www.youtube.com/@TeTiroUnaData, ya con la descripción. Ojo: el nombre y el handle quedaron «Data» en lugar de «Duda». Se le avisó a Juan Manuel.
+- Se armaron las 100 ideas de Shorts con el reparto del brief: 40 «Qué pasaría si», 30 curiosidades, 20 historias y 10 misterios. Cada idea tiene título, dato clave, idea visual, fuente para chequear y estado. Hay 10 marcadas con ⭐. Están en la Sheet de Claude y en .xlsx y .csv en `07_ideas`, y también en el proyecto (`03_Guiones`).
+- Short 01:
+  - Guion con datos verificados (Astronomy.com, Space.com, Goethe-Institut).
+  - Juan Manuel eligió ElevenLabs Starter para la voz (lo paga él) y armarlo en su After Effects.
+  - Se armaron las 8 escenas y el master por scripts.
+  - Los sonidos se bajaron de Pixabay con curl desde After Effects, porque los navegadores no pudieron descargar.
+  - Render de prueba: anda bien hasta 24 s y después falla por memoria.
+
+## 16/12/2026 (noche, más tarde) — Short 01 v2
+- Juan Manuel pidió rehacer el Short 01 a 50–60 s, con más explicación y ejemplos, tipografía más grande (quizás otra), más zoom de cámara sobre el texto, mejores gráficos, 3D y video/foto real con filtro.
+- Investigación: velocidad de giro, inercia del aire y del agua, vientos vs. Patricia (345 km/h), polos, Tierra quieta (día = año, océanos a los polos, modelo Esri), freno natural de 1,7 ms por siglo. Guion v2 con fuentes en `03_Guiones/guion-short-01-tierra-frena-v2.md`.
+- Comparativa de 4 tipografías en tamaño gigante sobre fondo de marca.
+- Primer 3D en Blender 5.2: Tierra toon de marca con continentes reales (Natural Earth), pin en Buenos Aires y frenazo con squash y cámara. Render de prueba y vista previa en video.
+- Pendientes: OK del guion v2, elección de tipografía, voz ElevenLabs, instalar fuentes, error de memoria del render de After Effects.
+
+## 16/12/2026 (22:34) — Sin ubicaciones puntuales
+- Juan Manuel pidió no poner nunca una ubicación puntual porque el canal va dirigido a todo el mundo.
+- Guion v3: se sacó Buenos Aires. Ahora dice «vos también vas a cientos de km/h» (vale para casi toda la población: a 60° de latitud son ≈ 835 km/h) y el supercontinente ecuatorial en lugar de la inundación al sur de BA.
+- Blender v2: sin pin y con el frenazo en una vista neutra del Atlántico. Nuevo render PNG con alfa y vista previa en video.
+
+## 16/12/2026 (23:00) — ¿Sobrevivirían los humanos?
+- Juan Manuel preguntó si sobrevivirían los humanos. Investigado: casi nadie; cerca de los polos se aguanta el golpe, pero después vienen tormentas y el aire se redistribuye (Live Science, ScienceAlert, Gizmodo).
+- Guion v4: la línea 7 pasa a ser «¿Sobreviviría alguien? Casi nadie. Solo quien esté cerca de los polos aguantaría el golpe… y después tendría que sobrevivir a todo lo demás.»
+
+## 16/12/2026 (23:10–23:50) — Voz, referencia y personaje
+- Guion v4 aprobado; tipografía Anton. Voz generada con Lionel (Eleven v4), 1:12; falta descargarla.
+- Juan Manuel mandó un video de referencia y pidió un personaje propio «incluso mejor». Hoja de personaje v1 con base, 3 poses (saluda, sale volando, piensa), 6 expresiones y paleta.
+
+## 16/12/2026 (23:40–23:58) — Personaje aprobado
+- Iteraciones con Juan Manuel: brazos (espejo, manga con codo y puño, IK), pelo sin «?», más simple, flequillito, mechones claros y oscuros, pelo que no atraviesa las orejas, cejas más cerca de los ojos.
+- Pidió corroborar todas las articulaciones: prueba con 16 poses. Se arregló la capa automática del brazo (delante del buzo cuando la mano cae encima), el contorno verde oscuro de la manga, la dirección de las zapatillas al caminar (`mira`) y se sumó la inclinación de cabeza.
+
+## 17/12/2026 — Short 01 v2
+- Juan pidió (00:10–00:28): estética más oscura y con suspenso pero divertida, sin subtítulos, más movimiento y zoom de cámara al texto, más 3D y buena producción. Bajó la voz a D:\Downloads.
+- Hecho: fondo noche con foco, estrellas, viñeta y grano; Tierra azul profundo con halo; cámara con zoom a cada texto + deriva; textos que flotan; ciudad 3D en Blender que sale volando; música de suspenso de Pixabay bajada desde Blender; mezcla voz + música con ducking + 33 SFX a −14 LUFS aprox.
+- Entregado `08_Shorts/short01-tierra-frena-v2.mp4` para aprobación.
